@@ -946,6 +946,12 @@ See `tramp-revert-buffer-with-sudo'. Recenters after the revert."
   :custom
   (magit-diff-refine-hunk t))
 
+(use-package git-commit
+  :ensure nil
+  :config
+  ;; don't spam abbrev update messages
+  (remove-hook 'git-commit-setup-hook #'git-commit-setup-capf))
+
 (defun my/repolist-vc ()
   "Show the VC status of the repo at point in `magit-repolist-mode'."
   (interactive)
