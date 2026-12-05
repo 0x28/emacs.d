@@ -634,7 +634,7 @@ external application."
   (setq completion-category-defaults nil)
   :custom
   (completion-styles '(orderless))
-  (orderless-component-separator #'orderless-escapable-split-on-space))
+  (orderless-component-separator #'orderless-escapable-split))
 
 ;;; org
 (use-package org
