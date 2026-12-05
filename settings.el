@@ -279,6 +279,13 @@ Doesn't respect version control ignores (like .gitignore)."
   (ediff-split-window-function 'split-window-horizontally)
   (ediff-window-setup-function 'ediff-setup-windows-plain))
 
+;;; elisp
+(use-package elisp-mode
+  :ensure nil
+  :defer t
+  :custom
+  (elisp-fontify-semantically t))
+
 ;;; embark
 (use-package embark
   :ensure t
