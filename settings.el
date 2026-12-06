@@ -794,6 +794,7 @@ and source file."
   (recentf-mode 1)
   :custom
   (recentf-max-saved-items 1000)
+  (recentf-autosave-interval 300)
   (recentf-auto-cleanup (* 60 2)))
 
 ;;; repeat
